@@ -16,7 +16,6 @@ Bu proje, Veritabanı Yönetim Sistemleri dersi final ödevi için geliştirilmi
     *   Geciken kitaplar listesi.
     *   En çok okunan kitaplar istatistiği.
 
-### Bonus Özellikler
 *   **Kategori Yönetimi:** Kitap kategorilerini yönetmek için ayrı ekran.
 *   **Dinamik Sorgu:** Çoklu filtreleme seçenekleri (Yazar, Yıl, Kategori vb.).
 *   **Dışa Aktarma:** Verileri **Excel** ve **PDF** formatında kaydetme.
@@ -67,12 +66,6 @@ java -cp ".;../lib/*" Main
 | :---     | :---          | :---   |
 | **Admin**    | `admin1`      | `1234` |
 | **Görevli**  | `gorevli1`    | `abcd` |
-
----
-
-## Proje Tanıtım Videosu
-Projenin detaylı anlatımı ve kullanım senaryoları için YouTube videomuzu izleyebilirsiniz:
-**[Video Linkini Buraya Yapıştırın]**
 
 ---
 
